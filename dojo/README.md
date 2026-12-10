@@ -36,3 +36,10 @@ the page with `mix-blend-mode: multiply`.
 
 - Footer legal line is carried over from the September feature.
 - Julia Momosé has no title in the copy doc; Jim Meehan's title appears only on the Toki page.
+
+## Domain
+
+The feature's public address is https://houseofsuntory.whiskyadvocate.com. That host shows this folder at
+its root: `middleware.js` (repo root) rewrites `/` to `/dojo`, and `vercel.json` maps `/serves/<slug>` to
+`/dojo/serves/<slug>` and redirects `/dojo...` URLs on that host to the short form. The pages also still
+work at `suntorytime.whiskyadvocate.com/dojo`.

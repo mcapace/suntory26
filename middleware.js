@@ -1,6 +1,6 @@
 // houseofsuntory.whiskyadvocate.com serves the DOJO feature (the /dojo folder) at its root.
 // A vercel.json rewrite can't do this because the root index.html is matched first.
-const DOJO_HOST = /^(houseofsuntory\.whiskyadvocate\.com|suntory26-.*\.vercel\.app)$/;
+const DOJO_HOST = /^houseofsuntory\.whiskyadvocate\.com$/;
 
 export const config = { matcher: '/' };
 
