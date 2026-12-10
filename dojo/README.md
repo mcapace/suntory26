@@ -24,17 +24,10 @@ the nav's "The Serves" jumps to the hero grid.
 
 ## Images
 
-Full resolution, from the Drive folder "Images": the Chief Blender photo (`chief-blender.jpg`), two
-Dojo in Practice shots (`practice-detail.jpg`, `practice-nose.jpg`), the Haku serve photo
-(`serve-haku.jpg`) and the four serve kanji icons (`icon-*.png`, white on transparent, behind each
-serve page title).
-
-Still interim, lifted from the wireframe PDF (and the Toki, Hibiki and Roku serve tiles from Don's
-screenshot), so low resolution: everything else in `dojo/assets/img`. The sources are in the Drive
-folder but are 14-54 MB each, over the 10 MB the Drive connector allows: `Homepage-1 Header.png`,
-`Homepage-2.jpg`, `Homepage-Dojo1`-`6.jpg`, `Homepage-DojoinPractice2`-`5`, `7`, `8.jpg`,
-`Homepage-Footer.jpg`, `Serves-Toki-Highball.jpg`, `Serves-Hibiki-Rocks.jpg`,
-`Serves-Roku-Gin-Fizz.jpg`. Replace keeping the same file names.
+All photography is from the full-resolution originals in the Drive folder "Images", resized for the
+web (1000-2400px wide) into `dojo/assets/img`. The four serve tiles (`serve-*.jpg`) are crops of the
+portrait `Serves-*.jpg` studio shots. The serve kanji icons (`icon-*.png`) are white on transparent
+and sit behind each serve page title.
 
 The six brand logos (`logo-*.png`) are rendered from the wireframe's vector art at 600 dpi and sit on
 the page with `mix-blend-mode: multiply`.
