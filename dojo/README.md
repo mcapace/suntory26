@@ -22,12 +22,19 @@ The four signature serves are the hero (Don's 12/4 note), as a 2×2 grid that li
 in place of the group bottle shot. The separate "Suntory Serves" row lower down is therefore gone and
 the nav's "The Serves" jumps to the hero grid.
 
-## Images are interim
+## Images
 
-Everything in `dojo/assets/img` was lifted from the wireframe PDF (and the serve tiles from Don's
-screenshot), so it is low resolution: the mosaic and strip photos are 220–670px wide. Replace them from
-`Images.zip` (494 MB, Eleni's Drive) keeping the same file names. Not yet in: the brand logo row under
-the Craft section (Yamazaki, Hakushu, Hibiki, Toki, Roku, Haku).
+Full resolution, from the Drive folder "Images": the Chief Blender photo (`chief-blender.jpg`) and two
+Dojo in Practice shots (`practice-detail.jpg`, `practice-nose.jpg`).
+
+Still interim, lifted from the wireframe PDF (and the serve tiles from Don's screenshot), so low
+resolution, 220-670px wide for the mosaic and strip photos: everything else in `dojo/assets/img`. The
+sources exist in the Drive folder but are 17-54 MB each, over the 10 MB the Drive connector allows:
+`Homepage-1 Header.png`, `Homepage-2.jpg`, `Homepage-Dojo1`-`6.jpg`, `Homepage-DojoinPractice2.jpg`,
+`Homepage-DojoinPractice7.jpg`, `Homepage-Footer.jpg`. Replace keeping the same file names.
+
+The six brand logos (`logo-*.png`) are rendered from the wireframe's vector art at 600 dpi and sit on
+the page with `mix-blend-mode: multiply`.
 
 ## To confirm
 
