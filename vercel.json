@@ -4,23 +4,31 @@
   "redirects": [
     {
       "source": "/dojo",
-      "has": [{ "type": "host", "value": "(houseofsuntory\\.whiskyadvocate\\.com|suntory26-.*\\.vercel\\.app)" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "(houseofsuntory\\.whiskyadvocate\\.com|suntory26-.*\\.vercel\\.app)"
+        }
+      ],
       "destination": "/",
       "permanent": false
     },
     {
       "source": "/dojo/serves/:slug",
-      "has": [{ "type": "host", "value": "(houseofsuntory\\.whiskyadvocate\\.com|suntory26-.*\\.vercel\\.app)" }],
+      "has": [
+        {
+          "type": "host",
+          "value": "(houseofsuntory\\.whiskyadvocate\\.com|suntory26-.*\\.vercel\\.app)"
+        }
+      ],
       "destination": "/serves/:slug",
       "permanent": false
     }
   ],
   "rewrites": [
     {
-      "source": "/",
-      "has": [{ "type": "host", "value": "(houseofsuntory\\.whiskyadvocate\\.com|suntory26-.*\\.vercel\\.app)" }],
-      "destination": "/dojo"
-    },
-    { "source": "/serves/:slug", "destination": "/dojo/serves/:slug" }
+      "source": "/serves/:slug",
+      "destination": "/dojo/serves/:slug"
+    }
   ]
 }
