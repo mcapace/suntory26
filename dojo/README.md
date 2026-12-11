@@ -43,3 +43,10 @@ The feature's public address is https://houseofsuntory.whiskyadvocate.com. That 
 its root: `middleware.js` (repo root) rewrites `/` to `/dojo`, and `vercel.json` maps `/serves/<slug>` to
 `/dojo/serves/<slug>` and redirects `/dojo...` URLs on that host to the short form. The pages also still
 work at `suntorytime.whiskyadvocate.com/dojo`.
+
+## Fonts
+
+Headings use PP Hatton Medium (`dojo/assets/fonts/PPHatton-Medium.woff2`, supplied by Shanken Creative Group).
+Body copy is specified as Omnes from Adobe Fonts. The stylesheet already asks for `omnes-pro` first; it shows
+Jost until an Adobe Fonts web project link (`<link rel="stylesheet" href="https://use.typekit.net/XXXXXXX.css">`)
+is added to the page head.
