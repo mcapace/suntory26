@@ -47,6 +47,5 @@ work at `suntorytime.whiskyadvocate.com/dojo`.
 ## Fonts
 
 Headings use PP Hatton Medium (`dojo/assets/fonts/PPHatton-Medium.woff2`, supplied by Shanken Creative Group).
-Body copy is specified as Omnes from Adobe Fonts. The stylesheet already asks for `omnes-pro` first; it shows
-Jost until an Adobe Fonts web project link (`<link rel="stylesheet" href="https://use.typekit.net/XXXXXXX.css">`)
-is added to the page head.
+Body copy is Omnes (`omnes-pro`, regular and bold) from the Adobe Fonts web project `qfa4nyg`, linked in each
+page head; Jost is the fallback if that stylesheet fails to load.
