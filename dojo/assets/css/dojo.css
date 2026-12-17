@@ -193,6 +193,7 @@ ul, ol { padding: 0; list-style: none; }
   .hero__copy { padding: 44px 24px 40px; }
   .craft__grid, .dojo__grid { grid-template-columns: 1fr; }
   .mosaic { position: static; }
+  .craft__photo { order: -1; }
   .craft__photo img { aspect-ratio: 16 / 10; }
   .people { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .practice, .practice--3 { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: 32px; }
